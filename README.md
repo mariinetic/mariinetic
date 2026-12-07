@@ -72,16 +72,6 @@ I focus on **LLMs and AI agents**: I enjoy building **intelligent solutions** wi
 
 <br> 
 
-## `// estatísticas`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mariinetic&show_icons=true&bg_color=fff0f6&title_color=d6336c&icon_color=ff5c93&text_color=7a2a52&ring_color=ff5c93&border_color=ffb3d0&hide_border=false&count_private=true&locale=pt-br" alt="GitHub Stats"/>
-&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariinetic&layout=compact&bg_color=fff0f6&title_color=d6336c&text_color=7a2a52&border_color=ffb3d0&hide_border=false&langs_count=6&locale=pt-br" alt="Top Languages"/>
-
-<br><br>
-
 <img width="1000" height="140" alt="footer" src="https://github.com/user-attachments/assets/81ee2267-c931-48e4-8e37-6bc71aa6eb8a" />
 
 </div>
