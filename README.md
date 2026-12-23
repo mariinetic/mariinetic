@@ -26,7 +26,7 @@
 
 <img align="right" src="./assets/kitty.gif" alt="Hello Kitty pixel art" width="200px">
 
-Oi, eu sou a **Mariana**. Trabalho como **Software Developer** e **AI Engineer em início de carreira na Ericsson**, e estou cursando **Banco de Dados na FATEC São José dos Campos (2024–2026)**.
+Oi, eu sou a **Mariana**. Trabalho como **Software Developer** e **AI Engineer na Ericsson** e sou formada em **Banco de Dados pela FATEC São José dos Campos (2024–2026)**.
 
 Meu foco são **LLMs e agentes de IA**: gosto de construir **soluções inteligentes** com modelos de linguagem e conectá-las a **sistemas backend** e **bancos de dados**, sempre aprendendo e aceitando novos desafios.
 
@@ -38,7 +38,7 @@ Meu foco são **LLMs e agentes de IA**: gosto de construir **soluções intelige
 
 <br>
 
-Hi there! I'm **Mariana**, a **Software Developer** and early-career **AI Engineer at Ericsson**, pursuing a degree in **Database Management** at **FATEC São José dos Campos (2024–2026)**.
+Hi there! I'm **Mariana**, a **Software Developer** and early-career **AI Engineer at Ericsson**, I have graduated with a degree in **Database Management** from **FATEC São José dos Campos (2024–2026)**.
 
 I focus on **LLMs and AI agents**: I enjoy building **intelligent solutions** with language models and connecting them to **backend systems** and **databases**, while continuously learning and taking on new challenges.
 
