@@ -8,7 +8,7 @@
 <br><br>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=D6336C&center=true&vCenter=true&width=680&lines=AI+Engineer+%40+Ericsson;LLMs+%26+AI+Agents;NLP+%7C+Deep+Learning+%7C+Data+Science;Vamos+construir+algo+incr%C3%ADvel" alt="AI Engineer na Ericsson, LLMs e agentes de IA, NLP, Deep Learning e Data Science" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=D6336C&center=true&vCenter=true&width=680&lines=AI+Engineer+%40+Ericsson;LLMs+%26+AI+Agents;NLP+%7C+Deep+Learning+%7C+Data+Science" alt="AI Engineer na Ericsson, LLMs e agentes de IA, NLP, Deep Learning e Data Science" />
 </a>
 
 <br>
